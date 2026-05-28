@@ -19,6 +19,7 @@ Basic Python programming
 Linux terminal usage
 OverTheWire Bandit challenges
 Basic web security concepts
+
 🛠 Tools I use
 Python
 Linux (kali)
