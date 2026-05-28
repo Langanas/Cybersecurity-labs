@@ -24,9 +24,13 @@ Basic web security concepts
 🛠 Tools I use
 
 Python
+
 Linux (kali)
+
 Git & GitHub
+
 OverTheWire
+
 Coddy.tech
 
 📌 Disclaimer
