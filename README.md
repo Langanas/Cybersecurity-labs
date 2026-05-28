@@ -26,6 +26,6 @@ Linux (kali)
 Git & GitHub
 OverTheWire
 Coddy.tech
-📌 Disclaimer
 
+📌 Disclaimer
 This repository is for educational purposes only. All projects are done in safe, legal learning environments.
